@@ -5,7 +5,7 @@ hide_table_of_contents: true
 
 # Embedding
 
-:::note
+:::info
 ## This is only for embedding the player {#only-embedding-player}
 If you would like to embed the actual CattyMod editor, check out [Embedding the Editor](editor-embed.md).
 :::
