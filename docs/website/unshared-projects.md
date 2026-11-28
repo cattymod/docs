@@ -39,7 +39,7 @@ In most other large websites, "unshared" or "private" things being effectively p
 
 We've always had the stance that if people want unshared projects to actually be private, they should talk to the Scratch Team. Perhaps enough people did that for the Scratch Team to listen.
 
-<!-- It's impressive that Scratch wasn't sued into the ground for the countless privacy violations this has surely caused -->
+*It's impressive that Scratch wasn't sued into the ground for the countless privacy violations this has surely caused... 🤔*
 
 ## For developers {#developers}
 
