@@ -1,8 +1,8 @@
 /** @type {import('@docusaurus/types').DocusaurusConfig} */
 module.exports = {
   title: 'CattyMod Docs',
-  url: 'https://cattymod.app',
-  baseUrl: '/docs',
+  url: 'https://docs.cattymod.app',
+  baseUrl: '/',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
   organizationName: 'CattyMod',
