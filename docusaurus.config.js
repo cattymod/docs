@@ -9,6 +9,12 @@ module.exports = {
   projectName: 'docs',
   trailingSlash: false,
   themeConfig: {
+    algolia: {
+      appId: '3J26IU9T6O',
+      apiKey: 'f00c6a506186f898851dc0622ea07f1a',
+      indexName: 'CattyMod Docs',
+      contextualSearch: true,
+    },
     navbar: {
       title: 'CattyMod Docs',
       logo: {
