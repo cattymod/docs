@@ -13,7 +13,7 @@ module.exports = {
       title: 'CattyMod Docs',
       logo: {
         alt: 'CattyMod Logo',
-        src: 'cattymod.app/assets/cattymod.svg',
+        src: 'https://cattymod.app/assets/cattymod.svg',
       },
       items: [
         {
