@@ -10,6 +10,6 @@ import {Redirect} from '@docusaurus/router';
     <meta name="robots" content="noindex" />
 </head>
 
-<Redirect to="/docs/extensions/blocks" />
+<Redirect to="/extensions/blocks" />
 
 Please go to [the new page](/extensions/blocks)!
