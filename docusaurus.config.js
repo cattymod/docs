@@ -11,6 +11,10 @@ module.exports = {
   themeConfig: {
     navbar: {
       title: 'CattyMod Docs',
+      logo: {
+        alt: 'CattyMod Logo',
+        src: 'cattymod.app/assets/cattymod.svg',
+      },
       items: [
         {
           href: '/packager/',
