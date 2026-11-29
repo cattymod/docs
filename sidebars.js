@@ -23,6 +23,7 @@ module.exports = {
     'website/new-compiler',
     'website/embedding',
     'website/how-it-works',
+    'website/mods',
     'website/javascript',
     'website/return',
     'website/cors',
