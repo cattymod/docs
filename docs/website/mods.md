@@ -13,8 +13,8 @@ CattyMod Mods and Modifications of CattyMod (Scratch mods) are separate things, 
 CattyMod Mods is a way to have JavaScript code that runs on loading CattyMod.
 
 There are 2 Types of mods accessible:
-- TurboWarp Mods (Addons)
-- Custom Mods (JS)
+- [TurboWarp Mods (Addons)](https://studio.cattymod.app/settings#mods-turbowarp)
+- [Custom Mods (JS)](https://studio.cattymod.app/settings#mods-custom)
 
 Addons are built-in user scripts that can do many actions to improve CattyMod. This includes Cat Blocks and the Pause Button!
 
