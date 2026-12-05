@@ -180,6 +180,6 @@ That's it! Head over to Scratch and click that cool item in the navbar.
 
 ![CattyMod Button](https://cattymod.app/assets/cattymod-navbar-icon.png)
 
-Click it, and CattyMod will open. Note, to open the project in CattyMod Automatically, follow the guide above this one.
+Click it, and CattyMod will open. Note, to open the project in CattyMod by just clicking it, follow the guide above this one.
 
 </details>
