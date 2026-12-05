@@ -7,7 +7,7 @@ hide_table_of_contents: true
 
 Want to open Scratch projects directly in **CattyMod**? Now you can!
 
-CattyMod has its own custom userscript for **Tampermonkey** that replaces the TurboWarp button in the Scratch project player with a CattyMod button. With just one click, you can launch any Scratch project in CattyMod!
+CattyMod has its own custom userscript for **Tampermonkey** adds a CattyMod button to Scratch Projects. With just one click, you can launch any Scratch project in CattyMod!
 
 ## Installation
 
