@@ -5,18 +5,39 @@ hide_table_of_contents: true
 
 # CattyMod Button
 
-CattyMod now has a Custom Userscript for Tampermonkey. This lets you add a button to Scratch that lets you open a project in CattyMod.
+Want to open Scratch projects directly in **CattyMod**? Now you can!
 
-## Step 1
-Download [Scratch Addons](https://scratchaddons.com) and [Tampermonkey](https://www.tampermonkey.net/) onto your browser.
+CattyMod has its own custom userscript for **Tampermonkey** that replaces the TurboWarp button in the Scratch project player with a CattyMod button. With just one click, you can launch any Scratch project in CattyMod!
 
-## Step 2
-Enable the "TurboWarp Button". Don't worry, your favorite Scratch Mod is going to be there soon!
+## Installation
 
-## Step 3
-In Tampermonkey, copy and paste this script into a new userscript, then press Ctrl+S to save.
+### Step 1: Install the required extensions
 
-```// ==UserScript==
+First, make sure you have both of these browser extensions installed:
+
+- [Scratch Addons](https://scratchaddons.com)
+- [Tampermonkey](https://www.tampermonkey.net/)
+
+You'll need both extensions for the CattyMod Button to work.
+
+### Step 2: Enable the TurboWarp Button
+
+1. Open the Scratch Addons settings.
+2. Find the **TurboWarp Button** addon.
+3. Make sure it's enabled.
+
+**Why TurboWarp?** Our userscript uses the existing TurboWarp button and transforms it into a CattyMod button. Your favorite Scratch mod gets its own place in the player!
+
+### Step 3: Install the CattyMod userscript
+
+1. Open Tampermonkey.
+2. Create a new userscript.
+3. Delete the default template.
+4. Copy and paste the script below.
+5. Press **Ctrl + S** to save.
+
+```javascript
+// ==UserScript==
 // @name         CattyMod Button for Scratch
 // @namespace    https://cattymod.app/
 // @version      1.1.0
@@ -68,12 +89,10 @@ In Tampermonkey, copy and paste this script into a new userscript, then press Ct
     function modifyButton(button) {
         if (button.classList.contains('cattymod-button')) return;
 
-        // Change the actual button
         button.title = 'CattyMod';
         button.setAttribute('aria-label', 'CattyMod');
         button.classList.add('cattymod-button');
 
-        // Replace the original click action
         button.addEventListener('click', event => {
             event.preventDefault();
             event.stopImmediatePropagation();
@@ -101,7 +120,23 @@ In Tampermonkey, copy and paste this script into a new userscript, then press Ct
 })();
 ```
 
-## And, DONE!
-You now have the cool CattyMod Button in the Scratch Player!
+## You're all set! 🎉
+
+That's it! Head over to any Scratch project and look for the new **CattyMod button** in the project player.
 
 ![CattyMod Button](https://cattymod.app/assets/cm-button.png)
+
+Click it, and the project will open in CattyMod in a new tab!
+
+## Troubleshooting
+
+**Can't see the CattyMod button?**
+
+- Check that Scratch Addons is installed and enabled.
+- Make sure the TurboWarp Button addon is turned on.
+- Check that the CattyMod userscript is enabled in Tampermonkey.
+- Refresh the Scratch project page.
+
+**The button doesn't open CattyMod?**
+
+Make sure you're viewing an actual Scratch project page with a valid project ID, and check that your browser isn't blocking the new tab.
