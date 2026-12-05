@@ -24,6 +24,7 @@ module.exports = {
     'website/embedding',
     'website/how-it-works',
     'website/mods',
+    'website/cm-button',
     'website/javascript',
     'website/return',
     'website/cors',
