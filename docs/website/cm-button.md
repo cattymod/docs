@@ -5,8 +5,13 @@ hide_table_of_contents: true
 
 # CattyMod Button
 
-Want to open Scratch projects directly in **CattyMod**? Now you can!
+CattyMod has two official ways to let you add a CattyMod Button to [Scratch](https://scratch.mit.edu). Click one below! We recommend option 1, but you can do 2.
 
+<details>
+    <summary>Project Player Button (Next to Remix)</summary>
+
+---
+    
 CattyMod has its own custom userscript for **Tampermonkey** adds a CattyMod button to Scratch Projects. With just one click, you can launch any Scratch project in CattyMod!
 
 ## Installation
@@ -141,3 +146,43 @@ Click it, and the project will open in CattyMod in a new tab!
 **The button doesn't open CattyMod?**
 
 Make sure you're viewing an actual Scratch project page with a valid project ID, and check that your browser isn't blocking the new tab.
+
+</details>
+
+<details>
+    <summary>Navbar Button (Next to Ideas)</summary>
+    
+---
+    
+CattyMod lets you add a button into the Scratch navbar that directly opens CattyMod Studio.
+## Installation
+
+### Step 1: Install the required extensions
+
+First, make sure you have this browser extension installed:
+
+- [Scratch Addons](https://scratchaddons.com)
+
+Install it if you haven't already.
+
+### Step 2: Enable Customizable Navigation Bar
+
+1. Open the Scratch Addons settings.
+2. Find the **Customizable Navigation Bar** addon.
+3. Make sure it's enabled.
+
+### Step 3: Configure Addon
+
+1. Click the dropdown (v) icon.
+2. Scroll Down and click "Add Row".
+3. Set the Name to `CattyMod` and URL to `https://studio.cattymod.app`.
+
+## You're all set! 🎉
+
+That's it! Head over to Scratch and click that cool item in the navbar.
+
+![CattyMod Button](https://cattymod.app/assets/cattymod-navbar-icon.png)
+
+Click it, and CattyMod will open. Note, to open the project in CattyMod Automatically, follow the guide above this one.
+
+</details>
