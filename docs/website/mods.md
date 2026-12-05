@@ -5,17 +5,54 @@ hide_table_of_contents: true
 
 # Mods
 
-:::info
-## This is not about Scratch mods {#scratch-mods}
-CattyMod Mods and Modifications of CattyMod (Scratch mods) are separate things, and are not related to each other in any way other than name.
-:::
+CattyMod Mods allow you to run JavaScript code when CattyMod loads, letting you customize and extend the studio with additional features and functionality.
 
-CattyMod Mods is a way to have JavaScript code that runs on loading CattyMod.
+There are **two types of mods** available:
 
-There are 2 Types of mods accessible:
 - [TurboWarp Mods (Addons)](https://studio.cattymod.app/settings#mods-turbowarp)
 - [Custom Mods (JS)](https://studio.cattymod.app/settings#mods-custom)
 
-Addons are built-in user scripts that can do many actions to improve CattyMod. This includes Cat Blocks and the Pause Button!
+## TurboWarp Mods (Addons)
 
-Custom Mods let you paste or type the code, then you can use them. You can find mods on [CattyMod Explore](https://cattymod.app/explore).
+TurboWarp Mods, also known as Addons, are built-in user scripts that provide additional features and improvements to CattyMod.
+
+They can modify parts of the studio, add new functionality, and improve the overall user experience.
+
+Some examples of features provided by addons include:
+
+- **Cat Blocks:** Adds additional blocks to the editor.
+- **Pause Button:** Adds functionality to pause project execution.
+
+You can enable or disable available addons from the [TurboWarp Mods settings](https://studio.cattymod.app/settings#mods-turbowarp).
+
+## Custom Mods (JS)
+
+Custom Mods allow you to write or add your own JavaScript code to CattyMod.
+
+Unlike built-in addons, Custom Mods let you provide your own code, giving you more flexibility over how you customize the studio.
+
+### Adding a Custom Mod
+
+To add a Custom Mod:
+
+1. Open [CattyMod Settings](https://studio.cattymod.app/settings#mods-custom).
+2. Paste or type your JavaScript code into the provided editor.
+3. Save or enable your mod, using the available controls.
+4. Reload CattyMod if necessary for your changes to take effect.
+
+### Supported Code
+
+Custom Mods support:
+
+- **JavaScript:** You can directly paste or type JavaScript code.
+- **Bookmarklets:** You can paste or type bookmarklet code. Bookmarklets are JavaScript snippets designed to run through browser bookmarks.
+
+**Not supported:**
+
+- **Tampermonkey Userscripts:** Userscripts designed to run through Tampermonkey are not supported directly. They may rely on Tampermonkey-specific APIs or functionality that Custom Mods does not provide.
+
+### Finding Custom Mods
+
+You don't have to create every mod yourself! You can find mods made by other users on [CattyMod Explore](https://cattymod.app/explore).
+
+Browse the available mods and find new ways to customize your CattyMod experience.
