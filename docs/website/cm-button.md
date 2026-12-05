@@ -9,8 +9,6 @@ CattyMod has two ways to let you add a CattyMod Button to [Scratch](https://scra
 
 <details>
     <summary>Project Player Button (Next to Remix)</summary>
-
----
     
 CattyMod has its own custom userscript for **Tampermonkey** adds a CattyMod button to Scratch Projects. With just one click, you can launch any Scratch project in CattyMod!
 
@@ -152,7 +150,6 @@ Make sure you're viewing an actual Scratch project page with a valid project ID,
 <details>
     <summary>Navbar Button (Next to Ideas)</summary>
     
----
     
 CattyMod lets you add a button into the Scratch navbar that directly opens CattyMod Studio.
 ## Installation
