@@ -36,9 +36,10 @@ Unlike built-in addons, Custom Mods let you provide your own code, giving you mo
 To add a Custom Mod:
 
 1. Open [CattyMod Settings](https://studio.cattymod.app/settings#mods-custom).
-2. Paste or type your JavaScript code into the provided editor.
-3. Save or enable your mod, using the available controls.
-4. Reload CattyMod if necessary for your changes to take effect.
+2. Click `Add Mod`.
+3. Paste or type your JavaScript code into the provided editor.
+4. Save or enable your mod, using the available controls.
+5. Reload CattyMod if necessary for your changes to take effect.
 
 ### Supported Code
 
