@@ -5,7 +5,7 @@ hide_table_of_contents: true
 
 # CattyMod Button
 
-CattyMod has two official ways to let you add a CattyMod Button to [Scratch](https://scratch.mit.edu). Click one below! We recommend option 1, but you can do 2.
+CattyMod has two ways to let you add a CattyMod Button to [Scratch](https://scratch.mit.edu). Click one below! We recommend option 1, but you can do 2.
 
 <details>
     <summary>Project Player Button (Next to Remix)</summary>
