@@ -119,6 +119,7 @@ You'll need both extensions for the CattyMod Button to work.
     });
 })();
 ```
+CattyMod licenses this userscript under the MIT License.
 
 ## You're all set! 🎉
 
