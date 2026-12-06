@@ -43,9 +43,10 @@ You'll need both extensions for the CattyMod Button to work.
 // ==UserScript==
 // @name         CattyMod Button for Scratch
 // @namespace    https://cattymod.app/
-// @version      1.1.0
+// @version      1.2.0
 // @description  Replaces the TurboWarp button with CattyMod
 // @match        https://scratch.mit.edu/*
+// @icon         https://cattymod.app/assets/cattymod.svg
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
