@@ -71,3 +71,11 @@ Returns the name of the current CattyMod layout:
 * `editor`
 * `fullscreen`
 * `unknown` (if the current URL doesn't match a recognized layout)
+
+## `Load Project from URL (url)` {#load-proj-url}
+
+This block uses `?project_url` to load a Project by URL. All other parameters and hash fragments are removed, however.
+
+## `Save Project` {#save-proj}
+
+This block saves the current project as project.cmp.
