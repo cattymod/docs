@@ -76,6 +76,6 @@ Returns the name of the current CattyMod layout:
 
 This block uses `?project_url` to load a Project by URL. All other parameters and hash fragments are removed, however.
 
-## `Save Project` {#save-proj}
+## `Save Project as name.format` {#save-proj}
 
-This block saves the current project as project.cmp.
+This block saves the current project to the user’s computer. You can customize the Project Name and Format, too.
