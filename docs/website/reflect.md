@@ -15,6 +15,87 @@ A public instance is available at [reflect.cattymod.app](https://reflect.cattymo
 
 The root URL redirects to the [CattyMod Reflect Docs](https://cattymod.app/docs/reflect).
 
+## Hosting
+
+We recommend using the Public Instance listed above, but you can host it yourself, if you would like to.
+
+<details>
+<summary>Online via Cloudflare</summary>
+
+1. **Open the Reflect repository.**  
+   Go to [cattymod/reflect](https://github.com/cattymod/reflect).
+
+2. **Copy the Worker code.**  
+   Open the `worker.js` file and click **Copy** to copy its contents.
+
+3. **Sign in to Cloudflare.**  
+   Visit the [Cloudflare Dashboard](https://dash.cloudflare.com) and sign in to your account.
+
+4. **Create a new Worker.**  
+   In the sidebar, navigate to **Build** → **Compute** → **Workers & Pages** → **Create Application** → **Start with Hello World!**
+
+5. **Deploy your Worker.**  
+   Enter a name for your Worker, then click **Deploy**.
+
+6. **Replace the placeholder code.**  
+   Once your Worker has been created, click **Edit Code**. Replace the existing placeholder code with the contents of `worker.js`.
+
+7. **Deploy again.**  
+   Click **Deploy** to publish your Reflect instance.
+
+**You're all set!** 🎉
+
+Your Reflect instance is now ready to use! Copy its URL from the address bar above the Worker preview.
+
+**A small request:** Please remember to credit me in your app's credits for creating the proxy you're using.
+
+**Want to try it out?** Head over to [CattyMod](https://studio.cattymod.app/settings#servers), select **Custom URL**, and paste your Worker URL.
+
+</details>
+
+
+<details>
+<summary>Via Wrangler CLI</summary>
+
+1. **Install the prerequisites.**  
+   Make sure you have [Node.js](https://nodejs.org) and [Git](https://git-scm.com) installed.
+
+2. **Clone the repository.**  
+   Open a terminal and run:
+
+   ```bash
+   git clone https://github.com/cattymod/reflect.git
+   ```
+
+3. **Navigate to the project directory.**
+
+   ```bash
+   cd reflect
+   ```
+
+4. **Install Wrangler.**  
+   If you're using npm, run:
+
+   ```bash
+   npm install -D wrangler@latest
+   ```
+
+5. **Start the development server.**
+
+   ```bash
+   npx wrangler dev
+   ```
+
+   Wrangler will start a local development server and display your Reflect URL in the terminal.
+
+**You're all set!** 🎉
+
+Copy the URL provided by Wrangler.
+
+**Want to try it out?** Head over to [CattyMod](https://studio.cattymod.app/settings#servers), select **Custom URL**, and paste your Reflect URL.
+
+</details>
+
 ## Features
 
 Reflect provides a number of endpoints for working with Scratch services, including:
