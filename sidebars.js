@@ -26,6 +26,7 @@ module.exports = {
     'website/mods',
     'website/cm-button',
     'website/javascript',
+    'website/reflect',
     'website/return',
     'website/cors',
     'website/expanded',
