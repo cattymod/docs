@@ -8,7 +8,7 @@ hide_table_of_contents: true
 
 This extension lets you add mobile-game-style advertisements to your projects! You can show video ads, allow users to skip them after a certain amount of time, and even give users rewards for watching ads.
 
-Ads are loaded from CattyMod's advertisement list and displayed using YouTube videos.
+Ads are loaded from [CattyMod's advertisement list](https://me.cattymod.app/adtube.txt) and displayed using YouTube videos.
 
 Check it out at https://cattymod.app/extensions/
 
