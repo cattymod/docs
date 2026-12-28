@@ -47,6 +47,7 @@ module.exports = {
     'extensions/stt',
     'extensions/dangoaudio',
     'extensions/captcha',
+    'extensions/ads',
     'extensions/blocks',
     'extensions/credits',
   ],
