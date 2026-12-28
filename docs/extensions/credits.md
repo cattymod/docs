@@ -33,6 +33,10 @@ Inspired by [TurboWarp Extension Gallery](https://extensions.turbowarp.org).
 ## I'm not a robot
 - Based on Modals, edits by [@Noahscratch493](https://me.cattymod.app).
 
+## Ads
+- Based on CattyMod Blocks, edits by [@Noahscratch493](https://me.cattymod.app).
+- Coins are from [FlatIcon](https://www.flaticon.com/free-icon/coin_10692946).
+
 ## CattyMod Blocks
 
 Tool icon is from https://svgsilh.com/ru/image/1294338.html under public domain.
