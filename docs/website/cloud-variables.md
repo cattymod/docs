@@ -5,7 +5,7 @@ hide_table_of_contents: true
 
 # Cloud Variables
 
-CattyMod uses TurboWarp's cloud variable server which is independent of Scratch.
+CattyMod uses [its own](https://cloud.cattymod.app) cloud variable server which is independent of Scratch.
 
 Some things to keep in mind:
 
@@ -19,6 +19,7 @@ Some things to keep in mind:
  - Do not abuse cloud variables to make unmoderated chat rooms.
  - There are no public cloud variable history logs.
  - Sensing colors or motion using the video sensing extension is disabled when cloud variables or custom extensions are used.
+ - CattyMod is using the [Render](https://render.com) free plan. Please don't take us out of our budget. 🫩
 
 ---
 
@@ -28,7 +29,7 @@ We allow and encourage developing bots and custom clients. However, due to persi
 
 ### Protocol {#protocol}
 
-The protocol is the [same as Scratch's cloud variables](https://github.com/TurboWarp/cloud-server/blob/master/doc/protocol.md). We provide a [barebones reference library for Node.js](https://www.npmjs.com/package/@turbowarp/mist). As the protocol is fully open, you do not need to use our library if you don't want to.
+The protocol is the [same as Scratch's cloud variables](https://github.com/cattymod/cloud-server/blob/master/doc/protocol.md). TurboWarp provides a [barebones reference library for Node.js](https://www.npmjs.com/package/@turbowarp/mist). As the protocol is fully open, you do not need to use our library if you don't want to.
 
 ### User-Agent is required {#user-agent}
 
